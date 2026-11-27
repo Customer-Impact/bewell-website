@@ -1,0 +1,5 @@
+.netlify
+.github
+*.zip
+DEPLOY.md
+netlify.toml
